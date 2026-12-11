@@ -1,4 +1,4 @@
-[![Banner](https://me.biswana.store/github/banner.svg)](https://github.com/philipboen)
+[![Banner](https://me.trailrok.xyz/github/banner.svg)](https://github.com/philipboen)
 
 ### Hey there! 👋
 
